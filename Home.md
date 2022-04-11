@@ -1,1 +1,3 @@
-Welcome to the CleanArchitectureADS wiki!
+Bu uygulama mimmarisi
+
+Temiz Kod yazımı, temiz mimari ifadeler olmak üzere yeni nesil programlama dilinin örneklerinden biridir.
